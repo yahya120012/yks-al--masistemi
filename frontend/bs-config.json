@@ -1,0 +1,10 @@
+{
+  "port": 5173,
+  "files": ["./**/*.{html,css,js}"],
+  "server": {
+    "baseDir": "./"
+  },
+  "ghostMode": false
+}
+
+
